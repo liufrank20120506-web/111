@@ -1,0 +1,34 @@
+[12012:4068:1226/144411.824:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[12012:12020:1226/144411.826:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v2.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v2.filemap.sogouime63874be1517
+[12012:12020:1226/144411.826:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[12012:12020:1226/144411.826:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
+[12012:4068:1226/144411.827:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[12012:4068:1226/144411.827:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[15228:13952:1226/144434.250:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[15228:15232:1226/144434.252:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v2.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v2.filemap.sogouime63874be1517
+[15228:15232:1226/144434.252:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[15228:15232:1226/144434.252:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
+[15228:13952:1226/144434.252:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[15228:13952:1226/144434.252:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[1868:14236:1226/144555.521:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[1868:4328:1226/144555.523:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v2.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v2.filemap.sogouime63874be1517
+[1868:4328:1226/144555.523:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[1868:4328:1226/144555.523:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
+[1868:14236:1226/144555.524:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[1868:14236:1226/144555.524:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[1868:4328:1226/144555.724:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi144.v2.filemap.sogouime
+[1868:4328:1226/144555.724:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:2
+[1868:4328:1226/144555.724:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
+[10520:5048:1226/145045.697:WARNING:t_skinfilemap.cpp(61)] SGRenderLog:CheckUpdate newMem.OpenMem failed, szNewMem:Local\sgime_skin.v2.filemap.sogouime err:系统错误2: 系统找不到指定的文件。  
+打开Filemap失败: Local\sgime_skin.v2.filemap.sogouime63874be1517
+[10520:5048:1226/145045.697:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:1
+[10520:5048:1226/145045.697:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
+[10520:12296:1226/145045.711:WARNING:profession_snapshot_cache.cpp(44)] profession snapshot invalidated: uid changed
+[10520:12296:1226/145045.714:WARNING:pyimmwrapper.cpp(1194)] profession store load failed, err=5 detail=record is absent
+[10520:12296:1226/145045.714:WARNING:profession_snapshot_cache.cpp(67)] profession snapshot load failed
+[10520:5048:1226/145045.935:WARNING:t_skinfilemap.cpp(68)] SGRenderLog:CheckUpdate newMem.OpenMem Suc, szNewMem:Local\sgime_skin.Dpi144.v2.filemap.sogouime
+[10520:5048:1226/145045.935:WARNING:t_skinfilemap.cpp(70)] SGRenderLog:CheckUpdate finish: old version:2
+[10520:5048:1226/145045.935:WARNING:t_skinfilemap.cpp(72)] SGRenderLog:CheckUpdate finish: new version:2
